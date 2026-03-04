@@ -9,6 +9,8 @@ A simple in memory banking system built with JavaScript objects and arrays.
 - Withdraw funds
 - Retrieve account by ID
 - Basic validation handling
+- Transfer between accounts
+- Validation for invalid and insfficient funds
 
 ## Concepts Practiced
 
@@ -28,7 +30,8 @@ getAccount(1)
 
 ## Next Improvements
 
-- Transfer between accounts
+<!-- - Transfer between accounts -->
+
 - Delete account
 - Freeze account
 - Transaction history
